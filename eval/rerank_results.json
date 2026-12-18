@@ -1,0 +1,136 @@
+{
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "results": [
+    {
+      "mode": "hybrid",
+      "n": 54,
+      "overall": {
+        "hit@1": 0.87,
+        "hit@3": 0.963,
+        "hit@5": 1.0,
+        "mrr@10": 0.926,
+        "ndcg@10": 0.941
+      },
+      "by_kind": {
+        "cross-lingual": {
+          "n": 6,
+          "hit@1": 0.5,
+          "hit@3": 0.667,
+          "hit@5": 1.0,
+          "mrr@10": 0.667,
+          "ndcg@10": 0.749
+        },
+        "fr": {
+          "n": 8,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        },
+        "keyword": {
+          "n": 12,
+          "hit@1": 0.833,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.917,
+          "ndcg@10": 0.938
+        },
+        "paraphrase": {
+          "n": 28,
+          "hit@1": 0.929,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.964,
+          "ndcg@10": 0.966
+        }
+      },
+      "latency_ms": {
+        "p50": 51.3,
+        "p95": 56.0
+      },
+      "refusal": {
+        "threshold": 0.455,
+        "balanced_accuracy": 0.981,
+        "answerable_min_sim": 0.382,
+        "unanswerable_max_sim": 0.428
+      },
+      "misses@5": []
+    },
+    {
+      "mode": "rerank",
+      "n": 54,
+      "overall": {
+        "hit@1": 0.907,
+        "hit@3": 0.944,
+        "hit@5": 0.963,
+        "mrr@10": 0.933,
+        "ndcg@10": 0.945
+      },
+      "by_kind": {
+        "cross-lingual": {
+          "n": 6,
+          "hit@1": 0.5,
+          "hit@3": 0.667,
+          "hit@5": 0.833,
+          "mrr@10": 0.649,
+          "ndcg@10": 0.732
+        },
+        "fr": {
+          "n": 8,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        },
+        "keyword": {
+          "n": 12,
+          "hit@1": 0.917,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.958,
+          "ndcg@10": 0.969
+        },
+        "paraphrase": {
+          "n": 28,
+          "hit@1": 0.964,
+          "hit@3": 0.964,
+          "hit@5": 0.964,
+          "mrr@10": 0.964,
+          "ndcg@10": 0.964
+        }
+      },
+      "latency_ms": {
+        "p50": 5476.8,
+        "p95": 7646.8
+      },
+      "refusal": {
+        "threshold": 0.447,
+        "balanced_accuracy": 0.981,
+        "answerable_min_sim": 0.382,
+        "unanswerable_max_sim": 0.428
+      },
+      "misses@5": [
+        {
+          "id": "q07",
+          "query": "How do I stop an agent that runs forever and burns money?",
+          "got": [
+            "ai-agents-01-what-is-an-ai-agent",
+            "ai-agents-05-monitoring-ai-agents",
+            "agentic-engineering-20-concepts"
+          ]
+        },
+        {
+          "id": "q52",
+          "query": "Comment surveiller un agent en production ?",
+          "got": [
+            "agentic-patterns-04-control-the-loop",
+            "agentic-patterns-05-memory-and-agentic-rag",
+            "agentic-patterns-06-evaluate-and-ship"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{"id": "q01", "query": "Why should an agent's autonomy be increased one step at a time?", "relevant": ["agentic-patterns-01-workflow-or-agent"], "kind": "paraphrase"}
+{"id": "q02", "query": "How does the ReAct pattern work?", "relevant": ["agentic-patterns-02-five-core-patterns"], "kind": "keyword"}
+{"id": "q03", "query": "When should I route a request to a specialized model?", "relevant": ["agentic-patterns-02-five-core-patterns"], "kind": "paraphrase"}
+{"id": "q04", "query": "What is the ReWOO pattern and why plan all tool calls up front?", "relevant": ["agentic-patterns-03-six-more-patterns"], "kind": "keyword"}
+{"id": "q05", "query": "evaluator-optimizer loop", "relevant": ["agentic-patterns-03-six-more-patterns"], "kind": "keyword"}
+{"id": "q06", "query": "What is the lethal trifecta?", "relevant": ["agentic-patterns-04-control-the-loop", "agentic-engineering-20-concepts"], "kind": "keyword"}
+{"id": "q07", "query": "How do I stop an agent that runs forever and burns money?", "relevant": ["agentic-patterns-04-control-the-loop"], "kind": "paraphrase"}
+{"id": "q08", "query": "Why are most agent memory bugs actually write bugs?", "relevant": ["agentic-patterns-05-memory-and-agentic-rag"], "kind": "paraphrase"}
+{"id": "q09", "query": "How can I keep a long agent run from overflowing its context window?", "relevant": ["agentic-patterns-05-memory-and-agentic-rag", "agentic-engineering-20-concepts"], "kind": "paraphrase"}
+{"id": "q10", "query": "difference between pass@k and pass^k", "relevant": ["agentic-patterns-06-evaluate-and-ship"], "kind": "keyword"}
+{"id": "q11", "query": "Can I trust an LLM as a judge for evals?", "relevant": ["agentic-patterns-06-evaluate-and-ship", "paperpilot-08-evaluation"], "kind": "paraphrase"}
+{"id": "q12", "query": "What's the difference between a chatbot and an AI agent?", "relevant": ["ai-agents-01-what-is-an-ai-agent"], "kind": "paraphrase"}
+{"id": "q13", "query": "MCP vs A2A: which protocol for connecting tools?", "relevant": ["ai-agents-02-mcp-a2a-acp-apis"], "kind": "keyword"}
+{"id": "q14", "query": "What happened to ACP?", "relevant": ["ai-agents-02-mcp-a2a-acp-apis"], "kind": "keyword"}
+{"id": "q15", "query": "pre-planned workflows versus dynamic just-in-time agents", "relevant": ["ai-agents-03-aot-vs-jit-workflows"], "kind": "paraphrase"}
+{"id": "q16", "query": "How do I scale an agent from ten users to ten thousand?", "relevant": ["ai-agents-04-scaling-ai-agents"], "kind": "paraphrase"}
+{"id": "q17", "query": "My dashboards are green but the agent gives wrong answers. How do I monitor it?", "relevant": ["ai-agents-05-monitoring-ai-agents"], "kind": "paraphrase"}
+{"id": "q18", "query": "How should I write a SKILL.md file?", "relevant": ["ai-agents-06-agent-skills"], "kind": "keyword"}
+{"id": "q19", "query": "What is an agent harness and should I use a framework?", "relevant": ["ai-agents-07-agent-harness"], "kind": "keyword"}
+{"id": "q20", "query": "How did biological neurons inspire artificial neural networks?", "relevant": ["ai-medicine-brain-01-brain-inspired-networks"], "kind": "paraphrase"}
+{"id": "q21", "query": "Is transformer attention similar to human attention?", "relevant": ["ai-medicine-brain-02-attention-and-memory"], "kind": "paraphrase"}
+{"id": "q22", "query": "Where does AI in medicine have the strongest evidence today?", "relevant": ["ai-medicine-brain-03-ai-in-medicine-today"], "kind": "paraphrase"}
+{"id": "q23", "query": "What are the regulatory risks of deploying medical AI?", "relevant": ["ai-medicine-brain-04-risks-and-regulation"], "kind": "paraphrase"}
+{"id": "q24", "query": "How do I extract medications from clinical notes with an LLM?", "relevant": ["ai-medicine-brain-05-clinical-notes-lab"], "kind": "paraphrase"}
+{"id": "q25", "query": "What does neuroscience say about the best way to study?", "relevant": ["ai-medicine-brain-06-learn-like-your-brain"], "kind": "paraphrase"}
+{"id": "q26", "query": "How can a hidden sentence in a document hijack an agent?", "relevant": ["i-tricked-my-own-ai-agent"], "kind": "paraphrase"}
+{"id": "q27", "query": "How do I read a Python stack trace?", "relevant": ["learn-to-read-logs"], "kind": "paraphrase"}
+{"id": "q28", "query": "What does an LLM actually do when it generates text?", "relevant": ["llm-landscape-01-what-is-an-llm"], "kind": "paraphrase"}
+{"id": "q29", "query": "open-weight models vs closed frontier labs", "relevant": ["llm-landscape-02-the-players"], "kind": "keyword"}
+{"id": "q30", "query": "What are rerankers and embedding models used for?", "relevant": ["llm-landscape-03-kinds-of-models"], "kind": "paraphrase"}
+{"id": "q31", "query": "How well do LLMs handle Darija and Arabic dialects?", "relevant": ["llm-landscape-04-beyond-english"], "kind": "keyword"}
+{"id": "q32", "query": "Why can a benchmark score be misleading?", "relevant": ["llm-landscape-05-reading-benchmarks"], "kind": "paraphrase"}
+{"id": "q33", "query": "How do I choose a model if my data cannot leave our servers?", "relevant": ["llm-landscape-06-choosing-a-model"], "kind": "paraphrase"}
+{"id": "q34", "query": "What goes in a CLAUDE.md file?", "relevant": ["no-vibe-coding"], "kind": "keyword"}
+{"id": "q35", "query": "How do I parse research PDFs into clean text?", "relevant": ["paperpilot-02-parse-pdfs"], "kind": "paraphrase"}
+{"id": "q36", "query": "Why should chunks never cross a section boundary?", "relevant": ["paperpilot-03-chunking"], "kind": "paraphrase"}
+{"id": "q37", "query": "How to build a vector store without a database", "relevant": ["paperpilot-04-embeddings-and-vector-store"], "kind": "paraphrase"}
+{"id": "q38", "query": "How do you verify citations in a RAG answer?", "relevant": ["paperpilot-05-retrieval-and-cited-answers"], "kind": "paraphrase"}
+{"id": "q39", "query": "How do I build a golden set to evaluate retrieval?", "relevant": ["paperpilot-08-evaluation"], "kind": "paraphrase"}
+{"id": "q40", "query": "How do I deploy a free public demo with Docker and CI?", "relevant": ["paperpilot-09-ship-it"], "kind": "paraphrase"}
+{"id": "q41", "query": "Qu'est-ce que le trio fatal en sécurité des agents ?", "relevant": ["agentic-patterns-04-control-the-loop", "agentic-engineering-20-concepts"], "kind": "fr"}
+{"id": "q42", "query": "Comment choisir un modèle quand les données ne peuvent pas sortir de nos serveurs ?", "relevant": ["llm-landscape-06-choosing-a-model"], "kind": "fr"}
+{"id": "q43", "query": "Pourquoi un score de benchmark peut-il être trompeur ?", "relevant": ["llm-landscape-05-reading-benchmarks"], "kind": "fr"}
+{"id": "q44", "query": "Comment découper un document en chunks sans couper les sections ?", "relevant": ["paperpilot-03-chunking"], "kind": "fr"}
+{"id": "q45", "query": "Quels sont les quatre types de mémoire d'un agent ?", "relevant": ["agentic-patterns-05-memory-and-agentic-rag"], "kind": "fr"}
+{"id": "q46", "query": "Comment lire un message d'erreur dans les logs ?", "relevant": ["learn-to-read-logs"], "kind": "fr"}
+{"id": "q47", "query": "Que dit la neuroscience sur la meilleure façon d'apprendre ?", "relevant": ["ai-medicine-brain-06-learn-like-your-brain"], "kind": "fr"}
+{"id": "q48", "query": "Comment fonctionne un LLM, en mots simples ?", "relevant": ["llm-landscape-01-what-is-an-llm"], "kind": "fr"}
+{"id": "q49", "query": "Quelle est la différence entre MCP et A2A ?", "relevant": ["ai-agents-02-mcp-a2a-acp-apis"], "kind": "cross-lingual"}
+{"id": "q50", "query": "Comment écrire un bon fichier SKILL.md ?", "relevant": ["ai-agents-06-agent-skills"], "kind": "cross-lingual"}
+{"id": "q51", "query": "Comment une phrase cachée peut-elle détourner un agent IA ?", "relevant": ["i-tricked-my-own-ai-agent"], "kind": "cross-lingual"}
+{"id": "q52", "query": "Comment surveiller un agent en production ?", "relevant": ["ai-agents-05-monitoring-ai-agents"], "kind": "cross-lingual"}
+{"id": "q53", "query": "Qu'est-ce qu'un harnais d'agent ?", "relevant": ["ai-agents-07-agent-harness"], "kind": "cross-lingual"}
+{"id": "q54", "query": "Comment coder avec Claude Code sans faire du vibe coding ?", "relevant": ["no-vibe-coding"], "kind": "cross-lingual"}
+{"id": "u01", "query": "What is the capital of Australia?", "relevant": [], "kind": "unanswerable"}
+{"id": "u02", "query": "How do I bake sourdough bread?", "relevant": [], "kind": "unanswerable"}
+{"id": "u03", "query": "What were Apple's quarterly earnings last year?", "relevant": [], "kind": "unanswerable"}
+{"id": "u04", "query": "Who won the 2018 football World Cup?", "relevant": [], "kind": "unanswerable"}
+{"id": "u05", "query": "How do I change the oil in a diesel car?", "relevant": [], "kind": "unanswerable"}
+{"id": "u06", "query": "Quelle est la recette du couscous ?", "relevant": [], "kind": "unanswerable"}
+{"id": "u07", "query": "Comment réparer une fuite d'eau sous l'évier ?", "relevant": [], "kind": "unanswerable"}
+{"id": "u08", "query": "What is the best hiking trail in the Alps?", "relevant": [], "kind": "unanswerable"}

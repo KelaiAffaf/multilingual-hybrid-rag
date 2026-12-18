@@ -1,0 +1,202 @@
+{
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "results": [
+    {
+      "mode": "bm25",
+      "n": 54,
+      "overall": {
+        "hit@1": 0.778,
+        "hit@3": 0.963,
+        "hit@5": 0.981,
+        "mrr@10": 0.868,
+        "ndcg@10": 0.892
+      },
+      "by_kind": {
+        "cross-lingual": {
+          "n": 6,
+          "hit@1": 0.5,
+          "hit@3": 0.667,
+          "hit@5": 0.833,
+          "mrr@10": 0.589,
+          "ndcg@10": 0.648
+        },
+        "fr": {
+          "n": 8,
+          "hit@1": 0.875,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.938,
+          "ndcg@10": 0.954
+        },
+        "keyword": {
+          "n": 12,
+          "hit@1": 0.833,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.917,
+          "ndcg@10": 0.938
+        },
+        "paraphrase": {
+          "n": 28,
+          "hit@1": 0.786,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.887,
+          "ndcg@10": 0.908
+        }
+      },
+      "latency_ms": {
+        "p50": 48.2,
+        "p95": 55.2
+      },
+      "refusal": {
+        "threshold": 0.443,
+        "balanced_accuracy": 0.954,
+        "answerable_min_sim": 0.287,
+        "unanswerable_max_sim": 0.428
+      },
+      "misses@5": [
+        {
+          "id": "q51",
+          "query": "Comment une phrase cachée peut-elle détourner un agent IA ?",
+          "got": [
+            "agentic-engineering-20-concepts",
+            "agentic-patterns-04-control-the-loop",
+            "ai-medicine-brain-01-brain-inspired-networks"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "dense",
+      "n": 54,
+      "overall": {
+        "hit@1": 0.87,
+        "hit@3": 0.963,
+        "hit@5": 0.963,
+        "mrr@10": 0.917,
+        "ndcg@10": 0.919
+      },
+      "by_kind": {
+        "cross-lingual": {
+          "n": 6,
+          "hit@1": 0.667,
+          "hit@3": 0.833,
+          "hit@5": 0.833,
+          "mrr@10": 0.75,
+          "ndcg@10": 0.772
+        },
+        "fr": {
+          "n": 8,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        },
+        "keyword": {
+          "n": 12,
+          "hit@1": 0.75,
+          "hit@3": 0.917,
+          "hit@5": 0.917,
+          "mrr@10": 0.833,
+          "ndcg@10": 0.855
+        },
+        "paraphrase": {
+          "n": 28,
+          "hit@1": 0.929,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.964,
+          "ndcg@10": 0.955
+        }
+      },
+      "latency_ms": {
+        "p50": 46.6,
+        "p95": 51.1
+      },
+      "refusal": {
+        "threshold": 0.455,
+        "balanced_accuracy": 0.981,
+        "answerable_min_sim": 0.382,
+        "unanswerable_max_sim": 0.428
+      },
+      "misses@5": [
+        {
+          "id": "q34",
+          "query": "What goes in a CLAUDE.md file?",
+          "got": [
+            "learn-to-read-logs",
+            "paperpilot-02-parse-pdfs",
+            "paperpilot-05-retrieval-and-cited-answers"
+          ]
+        },
+        {
+          "id": "q53",
+          "query": "Qu'est-ce qu'un harnais d'agent ?",
+          "got": [
+            "agentic-engineering-20-concepts",
+            "agentic-patterns-02-five-core-patterns",
+            "agentic-patterns-01-workflow-or-agent"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "n": 54,
+      "overall": {
+        "hit@1": 0.87,
+        "hit@3": 0.981,
+        "hit@5": 1.0,
+        "mrr@10": 0.931,
+        "ndcg@10": 0.94
+      },
+      "by_kind": {
+        "cross-lingual": {
+          "n": 6,
+          "hit@1": 0.5,
+          "hit@3": 0.833,
+          "hit@5": 1.0,
+          "mrr@10": 0.708,
+          "ndcg@10": 0.782
+        },
+        "fr": {
+          "n": 8,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        },
+        "keyword": {
+          "n": 12,
+          "hit@1": 0.833,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.917,
+          "ndcg@10": 0.938
+        },
+        "paraphrase": {
+          "n": 28,
+          "hit@1": 0.929,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.964,
+          "ndcg@10": 0.957
+        }
+      },
+      "latency_ms": {
+        "p50": 47.1,
+        "p95": 53.0
+      },
+      "refusal": {
+        "threshold": 0.455,
+        "balanced_accuracy": 0.981,
+        "answerable_min_sim": 0.382,
+        "unanswerable_max_sim": 0.428
+      },
+      "misses@5": []
+    }
+  ]
+}
