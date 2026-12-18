@@ -3,7 +3,7 @@ requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "cwa-rag"
+name = "multilingual-hybrid-rag"
 version = "1.0.0"
 description = "Bilingual hybrid RAG over the codewithAfaf blog: search and cited answers."
 readme = "README.md"

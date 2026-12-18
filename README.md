@@ -1,10 +1,10 @@
-# codewithAfaf RAG
+# Multilingual Hybrid RAG
 
-[![CI](https://github.com/KelaiAffaf/codewithafaf-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/KelaiAffaf/codewithafaf-rag/actions/workflows/ci.yml)
+[![CI](https://github.com/KelaiAffaf/multilingual-hybrid-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/KelaiAffaf/multilingual-hybrid-rag/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-Bilingual (English and French) search and cited answers over the [codewithAfaf](https://www.codewithafaf.com) blog: 67 posts, 829 chunks, one question box.
+Bilingual (English and French) hybrid search and cited answers, built on the [codewithAfaf](https://www.codewithafaf.com) blog: 67 posts, 829 chunks, one question box.
 
 Ask in French, get an English-only post. Ask about "RRF", get the exact section. Ask about sourdough bread, get an honest "not in the blog". Every answer links to the section it came from.
 
@@ -113,7 +113,7 @@ What I learned: a single headline metric hides the failure that matters. Breakin
 ## Quick start
 
 ```bash
-git clone https://github.com/KelaiAffaf/codewithafaf-rag && cd codewithafaf-rag
+git clone https://github.com/KelaiAffaf/multilingual-hybrid-rag && cd multilingual-hybrid-rag
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
